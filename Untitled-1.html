@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+    <head>
+      <header><meta charset="utf-8">
+    <!-- Load Font Awesome (for icons) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+        <title>slider</title>
+     <style>
+            
+    .slider {
+      position: relative;
+      margin-top: -200px;
+      width: 950px;
+      height: 500px;
+      margin:0;
+      overflow: hidden;
+      margin-left: 99px;
+      margin-top: 10px;
+      border-radius: 7px;
+    }
+
+        .slide {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      left: 100%;
+      opacity: 0;
+       margin-right: 100px;
+      background-size: cover;
+      background-position: center;
+      transition: all 1s ease-in-out;
+    }
+
+    .slide.active {
+      left: 0;
+      opacity: 1;
+    }
+
+    .caption {
+      position: absolute;
+      bottom: 30px;
+      left: 40px;
+      font-size: 2em;
+      color: #fff;
+      background: rgba(0,0,0,0.4);
+      padding: 10px 20px;
+      border-radius: 5px;
+      animation: fadeInUp 1s ease-out;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        transform: translateY(30px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+      
+    
+        </style>
+</head>
+<body>
+<div class="slider">
+    <div class="slide" style="background-image: url(images/PIC-2.jpg);">
+        <div class="caption">the home of all vegetable</div>
+    </div>
+    <div class="slide" style="background-image: url(images/PIC-4.jpg);">
+        <div class="caption">the very first animal</div>
+    </div>
+    <div class="slide" style="background-image: url(images/PIC-8.jpg);">
+        <div class="caption">the first Every</div>
+    </div>
+    <div class="slide" style="background-image: url(images/PIC-7.jpg);">
+        <div class="caption">stop with the disturbance</div>
+    </div>
+</div>
+         <!-- jQuery CDN -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>
+$(document).ready(function() {
+const slides=$('.slide');
+let index=0;
+
+function showNextslide() {
+slides.eq(index).removeClass('active');
+index=(index+1)% slides.length;
+slides.eq(index).addclass('active');
+}
+
+setInterval(showNextslide,4000);
+})
+</script>
+</body>
+</html>

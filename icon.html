@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+    <head>
+         <header><meta charset="utf-8">
+    <!-- Load Font Awesome (for icons) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+        <title>icon-practice</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <link rel="stylesheet" href="styles/icon.css">
+        <style>
+            .slider {
+      position: relative;
+      margin-top: -200px;
+      width: 950px;
+      height: 500px;
+      margin:0;
+      overflow: hidden;
+      margin-left: 99px;
+      margin-top: 10px;
+      border-radius: 7px;
+    }
+
+        .slide {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      left: 100%;
+      opacity: 0;
+       margin-right: 100px;
+      background-size: cover;
+      background-position: center;
+      transition: all 1s ease-in-out;
+    }
+
+    .slide.active {
+      left: 0;
+      opacity: 1;
+    }
+
+    .caption {
+      position: absolute;
+      bottom: 30px;
+      left: 40px;
+      font-size: 2em;
+      color: #fff;
+      background: rgba(0,0,0,0.4);
+      padding: 10px 20px;
+      border-radius: 5px;
+      animation: fadeInUp 1s ease-out;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        transform: translateY(30px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+        </style>
+    </head>
+    <body style="margin: 0;
+    padding-bottom: 1000px;">
+        <div class="header-1">
+       <center>Welcome To Hybrid Intanational<br> 
+        School.ltd
+        <div style="position: absolute;
+        font-family: Cambria;
+        background-color:#ddd ;
+        color: black;
+        right: 15px;
+        bottom: 3px;
+        cursor: grab;
+        font-size: 15px;">
+           <i class="fas fa-phone-alt"></i> Contact us on :08024242422,5335353535
+        </div>
+        <div style="position: absolute;
+        font-family: Cambria;
+        background-color:#ddd;
+        color: black;
+        left: 19px;
+        cursor: grab;
+        bottom: 3px;
+        font-size: 15px;">
+            Follow us on facebook <i class="fab fa-twitter"></i>
+        </div>
+        </div></center> 
+            <nav>
+                <ul>
+                    <li><a href="#">HOME</a></li>
+                    <li><a href="#">NEWS</a></li>
+                    <li><a href="#">GALLERY</a></li>
+                    <li><a href="#">CONTACTS</a></li>
+                </ul>
+            </nav>
+            <div class="side-bar">
+                <div class="side-buttons">REGISTER<BR>STUDENT</div>
+                 <div class="side-buttons">VISIT<BR>ADMISION<BR>OFFICER</div>
+                  <div class="side-buttons">COLLECT<BR>
+                    RESULT
+                  </div>
+                   <div class="side-buttons">LOGIN TO <br>SCHOOL<BR>PAGE</div>
+                    <div class="side-buttons">PAYMENT<BR>OF FEES</div>
+            </div>
+             <div style="display: inline-block;
+      position: fixed;
+      display: flex;
+      right: 0;
+      margin-left: -8px;
+      flex-direction: column;
+      align-items: center;
+      color: black;
+      bottom: 0px;
+      top:130px;
+      margin-top: -15px;
+      width: 100px;
+      border-right:1px solid #ffffff ;
+      border-top:1px solid #ffffff ;">
+                <div class="side-buttons">DROP<BR>COMMENT</div>
+                 <div class="side-buttons">VISIT<BR>DIRECTOR<BR>OFFICER</div>
+                  <div class="side-buttons"> COLLECT<BR>ADMMITION<BR>
+                    LETTER
+                  </div>
+                   <div class="side-buttons">LOGIN TO <br>SCHOOL<BR>PLATFORM</div>
+                    <div class="side-buttons">PAYMENT<BR>PARTYFEE</div>
+            </div>
+<div class="slider">
+  <div class="slide active" style="background-image: url(images/PIC-1.jpg);">
+    <div class="caption">The school provides a very condusive learing facility for  all board student</div>
+  </div>
+
+  <div class="slide" style="background-image: url(images/PIC-2.jpg);">
+    <div class="caption">All student are engaged in varios activity of the school from many part of work </div>
+  </div>
+
+  <div class="slide" style="background-image: url(images/PIC-3.jpg);">
+    <div class="caption">Every student are trained freindly to the juniors </div>
+  </div>
+
+  <div class="slide" style="background-image: url(images/PIC-4.jpg);">
+    <div class="caption">The schoool provides alot of librarise and labs for student to learn rapibly </div>
+  </div>
+
+  <div class="slide" style="background-image: url(images/PIC-6.jpg);">
+    <div class="caption">The school provides a very confortable uniform for both sinior and junior student</div>
+  </div>
+</div>
+         <!-- jQuery CDN -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>
+  $(document).ready(function() {
+ const slides=$('.slide');
+ let index=0;
+
+
+
+ function showNextslide() {
+ slides.eq(index).removeClass('active');
+ index =(index+1)% slides.length;
+ slides.eq(index).addClass('active');
+ }
+
+setInterval(showNextslide,4000);
+  })
+</script>
+</body>
+</html>
